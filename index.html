@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akan Name Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <header>
+            <h1>Akan Name Generator</h1>
+            <p>Discover your traditional Ghanaian name based on your birthdate and gender</p>
+        </header>
+        
+        <div class="form-container">
+            <form id="classForm">
+                <div class="form-group">
+                    <label for="birthdate">Select your birthdate:</label>
+                    <input type="date" id="bday" name="birthdate" required>
+                </div>
+                
+                <div class="form-group">
+                    <label>Select your gender:</label>
+                    <div class="radio-group">
+                        <div class="radio-option">
+                            <input type="radio" id="male" name="gender" value="male" required>
+                            <label for="male">Male</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="female" name="gender" value="female">
+                            <label for="female">Female</label>
+                        </div>
+                    </div>
+                </div>
+                
+                <button type="submit">Find My Akan Name</button>
+            </div>
+            <form>
+        </div>
+
+        <div id="result" class="result-container">
+            <h2>Your Akan Name</h2>
+            <div class="result-content">
+                <span class="akan-name" id="akanNameResult"></span>
+                <p id="birthdayInfo"></p>
+            </div>
+        </div>
+
+        <div class="info-section">
+            <h3>About Akan Names</h3>
+            <p>Akan names are derived from Ghanian culture where children are given their first name based on the day of the week they were born. This tradition is shared by the Akan people of Ghana and Ivory Coast.</p>
+        </div>
+    </main>
+<script src="script.js"></script>
+</body>
+</html>
